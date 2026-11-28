@@ -52,6 +52,8 @@ The output CSV includes customer_id, predicted_change, and predicted probabiliti
 | **`stay`** | `160` | `448` | `199` | `807` |
 | **`upgrade`** | `22` | `76` | `172` | `270` |
 
+<img width="1600" height="1024" alt="imagen" src="https://github.com/user-attachments/assets/7e16466c-85fa-4ff2-a6b1-fcb718affb33" />
+
 #### Per-Class Metrics
 | Class | Precision | Recall | F1-Score | Support |
 | :--- | :---: | :---: | :---: | :---: |
